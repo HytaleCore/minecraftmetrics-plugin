@@ -36,7 +36,7 @@ A lightweight metrics collection library for Minecraft plugins.
     <dependency>
         <groupId>com.github.hytalecore</groupId>
         <artifactId>minecraftmetrics-plugin</artifactId>
-        <version>v1.0.0</version>
+        <version>v1.0.1</version>
         <scope>compile</scope>
     </dependency>
 </dependencies>
@@ -88,7 +88,7 @@ public class YourPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         // Get your plugin ID from https://minecraftmetrics.net/plugins
-        int pluginId = 12345; // Replace with your actual plugin ID
+        String pluginId = "12345"; // Replace with your actual plugin ID
         Metrics metrics = new Metrics(this, pluginId);
     }
 }
@@ -105,7 +105,7 @@ public class YourPlugin extends Plugin {
     @Override
     public void onEnable() {
         // Get your plugin ID from https://minecraftmetrics.net/plugins
-        int pluginId = 12345; // Replace with your actual plugin ID
+        String pluginId = "12345"; // Replace with your actual plugin ID
         Metrics metrics = new Metrics(this, pluginId);
     }
 }

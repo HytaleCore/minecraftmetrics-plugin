@@ -41,7 +41,7 @@ public class MetricsManager {
     private final String serverUUID;
 
     // Map of registered services (serviceId -> MetricsBase)
-    private final Map<Integer, MetricsBase> registeredServices;
+    private final Map<String, MetricsBase> registeredServices;
 
     // The scheduler to submit data
     private final ScheduledExecutorService scheduler;
@@ -114,7 +114,7 @@ public class MetricsManager {
      *
      * @param serviceId The service ID to unregister
      */
-    public void unregisterService(int serviceId) {
+    public void unregisterService(String serviceId) {
         registeredServices.remove(serviceId);
         logger.info("Unregistered plugin " + serviceId + " from MinecraftMetrics");
     }

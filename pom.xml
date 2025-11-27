@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>minecraftmetricsplugin</groupId>
     <artifactId>minecraftmetrics-plugin</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
     <name>MinecraftMetrics Plugin</name>
     <description>A metrics collection library for Minecraft plugins</description>

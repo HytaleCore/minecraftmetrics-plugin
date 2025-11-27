@@ -23,7 +23,7 @@ public class Metrics {
      * @param serviceId The id of the service (plugin)
      * Get your ID at https://minecraftmetrics.net/plugins
      */
-    public Metrics(Plugin plugin, int serviceId) {
+    public Metrics(Plugin plugin, String serviceId) {
         this.plugin = plugin;
         // Get the config
         MetricsConfig config = new MetricsConfig(

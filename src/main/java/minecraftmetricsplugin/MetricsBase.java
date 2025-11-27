@@ -16,7 +16,7 @@ public class MetricsBase {
     private final Logger logger;
 
     // The plugin/service ID
-    private final int serviceId;
+    private final String serviceId;
 
     // The config instance
     private final MetricsConfig config;
@@ -42,7 +42,7 @@ public class MetricsBase {
      */
     public MetricsBase(
             Logger logger,
-            int serviceId,
+            String serviceId,
             MetricsConfig config,
             Callable<JsonObject> appendPlatformData,
             Callable<JsonObject> appendServiceData,
@@ -60,7 +60,7 @@ public class MetricsBase {
         }
 
         // Prevents someone using the example Plugin ID from working...
-        if(serviceId == 12345) {
+        if(serviceId == "12345") {
             this.manager = null;
             return;
         }
@@ -89,7 +89,7 @@ public class MetricsBase {
      *
      * @return The service ID
      */
-    public int getServiceId() {
+    public String getServiceId() {
         return serviceId;
     }
 
